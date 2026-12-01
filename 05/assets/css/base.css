@@ -18,6 +18,9 @@ body {
 .card, figcaption {
     color:#7a2600;
 }
+p{
+    max-width:65ch
+}
 img{
     display:block;
     max-width:100%;
@@ -27,4 +30,5 @@ img{
     padding:1rem;
     border:1px solid #68758a;
     border-radius:.5rem;
+    margin:1rem;
 }
