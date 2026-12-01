@@ -19,7 +19,14 @@ body {
     color:#7a2600;
 }
 p{
-    max-width:65ch
+    max-width:65ch;
+    font-size: 1.1em;
+    max-width: fit-content;
+    line-height:15px;
+
+}
+h1{
+    margin:30px;
 }
 img{
     display:block;
