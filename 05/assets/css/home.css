@@ -5,3 +5,8 @@
 a[href]{
     color:rgb(52, 27, 101);
 }
+.container { 
+    width: calc(100% - 2rem); 
+    max-width: 68rem; 
+}
+img { display: block; max-width: 100%; height: auto; }
