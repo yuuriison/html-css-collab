@@ -5,3 +5,9 @@
 a[href]{
     color:#305470;
 }
+li{
+    line-height:30px;
+}
+footer p{
+    line-height:25px;
+}
