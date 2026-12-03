@@ -14,4 +14,8 @@ Od collab 01 do collab 03
 - zapomnieliśmy wpisywać update'ów :-)
 
 Collab 04
-- Wprowadzono CSS do strony HTML
+- Wprowadzono CSS do stron HTML
+
+Collab 05
+- Wprowadzono zaawansowane kaskadowe arkusze stylu do stron HTML
+- Ułatwiono odczytywanie kodu stron HTML
